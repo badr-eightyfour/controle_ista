@@ -1,0 +1,40 @@
+#header{text-align: center;
+    border: solide red 2px;
+    background-color: blue;
+    height: 90px;
+    padding: 10px;
+    
+
+}
+img{width: 160px;
+    height:auto;
+    position: absolute;
+    left:600px;
+
+     }
+#rightDiv{width: 62%;
+        background-color: brown;
+        height: 300px;
+        text-align: center;
+         }
+#menu{
+    background-color: green;
+    width: 34%;
+    position: absolute;
+    top:163px;
+    right: 17px;
+    height: 285px;
+}
+#footer{text-align: center;
+    background-color: violet;
+    height: 60px;
+    padding: 10px;
+    margin-top: 15px;
+}
+*{margin-left: 10px;
+  margin-right: 10px;}
+button{background-color: red;
+      width:420px;
+      height: 60px;
+      margin: 12px;
+      color: yellow;}
